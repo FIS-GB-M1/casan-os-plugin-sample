@@ -1,0 +1,7 @@
+{
+  "name": "log-tools",
+  "version": "1.0.0",
+  "description": "Sample plugin for CASAN OS: two skills for reading logs, an MCP server that queries and annotates logs, and a hook CASAN OS skips.",
+  "author": { "name": "FIS-GB-M1" },
+  "license": "MIT"
+}

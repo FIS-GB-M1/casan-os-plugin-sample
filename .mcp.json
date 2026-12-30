@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "log-store": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.js"],
+      "env": {
+        "LOG_API_KEY": "${LOG_API_KEY}",
+        "LOG_API_URL": "https://api.example.com/v1/logs"
+      }
+    },
+    "docs": {
+      "type": "http",
+      "url": "https://mcp.deepwiki.com/mcp"
+    }
+  }
+}
